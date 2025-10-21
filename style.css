@@ -1,0 +1,156 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #90aebb;  
+    color: #000000;          
+    margin: 0;
+    padding: 20px;
+}
+ 
+.content{
+    max-width: 1000px;
+    width: 80%;
+    margin: 60px auto;
+    padding: 20px 40px;
+    background-color: #f0cdaebf;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(108, 67, 42, 0.2);
+    font-size: 25px;
+    line-height: 1.8;
+    
+}
+
+.home-text {
+    color: #4a2e1d;
+    font-weight: 300;
+    text-shadow: none;
+}
+
+@media (max-width: 600px) {
+    .home-text {
+        width: 98%;
+        font-size: 19px;
+        padding: 25px 20px;
+        margin: 30px auto;
+    }
+}
+
+nav {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+    padding: 8px 16px;
+    background-color: #aad2e3c8;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #647b93;
+    color: #fff7f0;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(92, 52, 27, 0.1);
+}
+
+form label {
+    display: block;
+    margin: 20px 10px 10px;
+    font-weight: bold;
+    color: #1a4f6a;
+}
+
+form input[type="text"],
+form input[type="number"] {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #9bc0d9;
+    border-radius: 15px;
+}
+
+form input[type="submit"] {
+    margin-top: 20px;
+    background-color: #90aebb;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form input[type="submit"]:hover {
+    background-color: #90aebb;
+}
+
+table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: #fff0e6;
+    box-shadow: 0 2px 8px rgba(92, 52, 27, 0.1);
+}
+
+thead {
+    background-color: #ffffff;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    border: 1px solid #000000;
+}
+
+tr:hover {
+    background-color: #211e1e16;
+}
+
+th {
+    color: #000000;
+}
+
+@media (max-width: 600px) {
+    table, form {
+        width: 100%;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+}
+
+.encerrar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   padding: 10px; 
+   background-color: #c0392b; 
+   color: white; 
+   border: none; 
+   border-radius: 5px; 
+   cursor: pointer;
+
+}
